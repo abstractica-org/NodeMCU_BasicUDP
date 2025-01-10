@@ -1,2 +1,2 @@
 # NodeMCU_BasicUDP
-Basic UDP for NodeMCU
+A base class for NodeMCU UDP projects
